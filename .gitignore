@@ -2,3 +2,4 @@ KS
 build/
 *.o
 .DS_Store
+*.dSYM/
